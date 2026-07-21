@@ -1,5 +1,3 @@
-new CustomerController(service);# Customer Admin API (Node.js + TypeScript)
-
 ## Overview
 
 A RESTful API built using **Node.js**, **TypeScript**, and **Express** for managing customer data.
@@ -54,7 +52,7 @@ Database defaults are used for:
 ---
 
 # Project Structure
-
+```
 src
 │
 ├── config
@@ -92,7 +90,7 @@ src
 │
 └── validators
 └── customerValidator.ts
-
+```
 
 
 ---
@@ -100,7 +98,7 @@ src
 # Architecture
 
 The API follows a layered architecture:
-
+```
 HTTP Request
   |
   v
@@ -114,7 +112,7 @@ Repository
   |
   v
 Sql Server DB
-  
+```  
 
 ## Controller Layer
 
