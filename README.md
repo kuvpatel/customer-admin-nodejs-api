@@ -259,23 +259,23 @@ http://localhost:3000/api-docs
 
 ## Planned improvements:
 
-Customer API
-Pagination
-Searching
-Sorting
-Filtering
-Email uniqueness validation
+- Customer API
+- Pagination
+- Searching
+- Sorting
+- Filtering
+- Email uniqueness validation
 
 ## Security
-JWT authentication
-Role-based authorization
+- JWT authentication
+- Role-based authorization
 
 ## Additional Features
-Orders management
-Products management
-Categories management
-Reporting endpoints
-Logging
-Automated testing
-Docker support
+- Orders management
+- Products management
+- Categories management
+- Reporting endpoints
+- Logging
+- Automated testing
+- Docker support
 
